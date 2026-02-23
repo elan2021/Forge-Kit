@@ -8,15 +8,24 @@ Forge Kit is an AI agent system that analyzes any project (URL, description, or 
 
 ## ⚡ Quick Install
 
+**Option A — Agents only (fastest, no CLI needed):**
 ```bash
-npx @forgeteam/forge-kit init
+npx degit elan2021/Forge-Kit/.agent .agent
 ```
 
-Or globally:
+This copies the `.agent/` folder directly into your project. Open in Cursor or Windsurf and start using `/forge`, `/analyze`, etc.
 
+**Option B — Install the `forge` CLI globally:**
 ```bash
-npm install -g @forgeteam/forge-kit
+npm install -g github:elan2021/Forge-Kit
 forge init
+```
+
+Then in any project:
+```bash
+forge init      # installs .agent/ in current directory
+forge status    # check installation
+forge update    # update to latest
 ```
 
 ---
