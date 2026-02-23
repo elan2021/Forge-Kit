@@ -1,0 +1,18 @@
+# Tudo que NÃO deve ir no pacote npm
+
+# Dev
+node_modules/
+.env*
+
+# Docs e config de dev
+forge.md
+orchestrator.md
+AGENTS.md
+
+# Metadados do repo
+.github/
+.gitignore
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,49 @@
+{
+  "name": "@elan2021/forge-kit",
+  "version": "1.0.0",
+  "description": "Transform any idea or GitHub link into a complete, production-ready project",
+  "type": "module",
+  "bin": {
+    "forge": "./bin/forge.js"
+  },
+  "scripts": {
+    "prepublishOnly": "node -e \"console.log('✅ Ready to publish')\"",
+    "test": "node bin/forge.js status"
+  },
+  "keywords": [
+    "ai",
+    "agents",
+    "scaffold",
+    "codegen",
+    "cursor",
+    "windsurf",
+    "forge",
+    "ai-agents",
+    "llm",
+    "developer-tools"
+  ],
+  "author": "Forge Team",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.0.0",
+    "fs-extra": "^11.2.0",
+    "ora": "^8.0.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "bin/",
+    ".agent/",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/elan2021/Forge-Kit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/elan2021/Forge-Kit/issues"
+  },
+  "homepage": "https://github.com/elan2021/Forge-Kit#readme"
+}
